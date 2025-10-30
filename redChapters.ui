@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>RedChapters</class>
+ <widget class="QMainWindow" name="RedChapters">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>550</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">font-family: Noto Sans SC;
+                background-color: #fffff
+            </string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout_2">
+    <item row="0" column="0">
+     <layout class="QVBoxLayout" name="verticalLayout" stretch="1,15,0">
+      <item>
+       <widget class="QLabel" name="label">
+        <property name="styleSheet">
+         <string notr="true">color: #b862c6;
+                                                                                    font-weight: bold;
+                                                                                    font-size: 25pt;
+                                                                                    background-color: none;
+                                                                                    border: none;
+                                                                                </string>
+        </property>
+        <property name="text">
+         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;Глава&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QVBoxLayout" name="verticalLayout_2">
+        <item>
+         <layout class="QVBoxLayout" name="verticalLayout_8">
+          <item>
+           <widget class="QComboBox" name="manga_idR">
+            <property name="styleSheet">
+             <string notr="true">background-color:#b862c6;
+                                                                            color: #F4EBDB;border-radius: 7px;
+font-size: 30pt;\ncolor: white;\npadding-left: 10px;
+                                                                        </string>
+            </property>
+            <property name="placeholderText">
+             <string>Манга</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QVBoxLayout" name="verticalLayout_7">
+          <item>
+           <widget class="QLineEdit" name="titleR">
+            <property name="styleSheet">
+             <string notr="true">background-color: #b862c6;
+                                                                            color: #F4EBDB;border-radius: 7px;
+font-size: 30pt;\ncolor: white;\npadding-left: 10px;
+                                                                        </string>
+            </property>
+            <property name="placeholderText">
+             <string>Название</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QVBoxLayout" name="verticalLayout_5">
+          <item>
+           <widget class="QLineEdit" name="volume_numR">
+            <property name="styleSheet">
+             <string notr="true">background-color: #b862c6;
+                                                                            color: #F4EBDB;border-radius: 7px;
+font-size: 30pt;\ncolor: white;\npadding-left: 10px;
+                                                                        </string>
+            </property>
+            <property name="placeholderText">
+             <string>Том</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QVBoxLayout" name="verticalLayout_4">
+          <item>
+           <widget class="QLineEdit" name="chapter_numR">
+            <property name="styleSheet">
+             <string notr="true">background-color: #b862c6;
+                                                                            color: #F4EBDB;border-radius: 7px;
+font-size: 30pt;\ncolor: white;\npadding-left: 10px;
+                                                                        </string>
+            </property>
+            <property name="placeholderText">
+             <string>Глава</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QVBoxLayout" name="verticalLayout_3" stretch="0">
+          <item>
+           <widget class="QComboBox" name="statusR">
+            <property name="styleSheet">
+             <string notr="true">background-color:#b862c6;
+                                                                            color: #F4EBDB;border-radius: 7px;
+font-size: 30pt;\ncolor: white;\npadding-left: 10px;
+                                                                        </string>
+            </property>
+            <property name="placeholderText">
+             <string>Статус</string>
+            </property>
+            <item>
+             <property name="text">
+              <string>выпущена</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>не выпущена</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QVBoxLayout" name="verticalLayout_12">
+        <item>
+         <widget class="QLabel" name="label_2">
+          <property name="styleSheet">
+           <string notr="true">color: #b862c6;
+font-weight: bold;
+font-size: 15pt;
+background-color: none;
+border: none;
+                                                                                </string>
+          </property>
+          <property name="text">
+           <string>Дата релиза:</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QDateEdit" name="release_dateR">
+          <property name="styleSheet">
+           <string notr="true">background-color: #b862c6;
+                                                                            color: #F4EBDB;border-radius: 7px;
+font-size: 30pt;\ncolor: white;\npadding-left: 10px;
+                                                                        </string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </item>
+    <item row="2" column="0">
+     <layout class="QHBoxLayout" name="horizontalLayout" stretch="2,3,2">
+      <item>
+       <widget class="QFrame" name="frame">
+        <property name="frameShape">
+         <enum>QFrame::Shape::StyledPanel</enum>
+        </property>
+        <property name="frameShadow">
+         <enum>QFrame::Shadow::Raised</enum>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="save_chaptersR">
+        <property name="styleSheet">
+         <string notr="true">
+                                                                                                QPushButton{
+                                                                                                color: rgb(255, 255,
+                                                                                                255);
+                                                                                                background-color:#b862c6;
+                                                                                                border: 1px solid
+                                                                                                rgba(255,255,255,40);
+                                                                                                border-radius:7px;
+                                                                                                width: 230;
+                                                                                                height: 50;
+                                                                                                }
+                                                                                                QPushButton:hover{
+                                                                                                background-color:
+                                                                                                #a245b3;
+                                                                                                }
+                                                                                                QPushButton:pressed{
+                                                                                                background-color:#b862c6;
+                                                                                                }
+                                                                                            </string>
+        </property>
+        <property name="text">
+         <string>Сохранить</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QFrame" name="frame_2">
+        <property name="frameShape">
+         <enum>QFrame::Shape::StyledPanel</enum>
+        </property>
+        <property name="frameShadow">
+         <enum>QFrame::Shadow::Raised</enum>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item row="1" column="0">
+     <spacer name="verticalSpacer">
+      <property name="orientation">
+       <enum>Qt::Orientation::Vertical</enum>
+      </property>
+      <property name="sizeHint" stdset="0">
+       <size>
+        <width>20</width>
+        <height>40</height>
+       </size>
+      </property>
+     </spacer>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
